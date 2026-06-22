@@ -1,0 +1,6 @@
+{
+  "name": "Serwisy Samochodowe Kraków",
+  "description": "Profesjonalne strony internetowe dla warsztatu AMS Bronowicki oraz zakładu Jacek Rakowski w Krakowie, z interaktywnymi mapami i rotacją 10 opinii Google.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
