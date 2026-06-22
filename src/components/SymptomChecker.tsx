@@ -93,7 +93,7 @@ export default function SymptomChecker({ onAddSymptomToQuote, accentColor }: Sym
       </div>
 
       <p className="text-neutral-300 text-xs mb-4">
-        Zauważyłeś niepokojące zachowanie swojego samochodu? Wybierz najczęstszy objaw z listy, aby dowiedzieć się, co może być przyczyną pętli awarii oraz sprawdzić szacunkowy koszt usunięcia usterki w warsztacie AMS.
+        Zauważyłeś niepokojące zachowanie swojego samochodu? Wybierz najczęstszy objaw z listy, aby dowiedzieć się, co może być przyczyną pętli awarii oraz sprawdzić szacunkowy koszt usunięcia usterki w naszym warsztacie.
       </p>
 
       {/* Grid of Symptoms buttons */}

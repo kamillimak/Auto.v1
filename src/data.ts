@@ -61,18 +61,18 @@ export interface BusinessDetails {
 export const businessesData: { [key: string]: BusinessDetails } = {
   ams: {
     id: 'ams',
-    name: 'AMS Bronowicki',
+    name: 'A jak Auto',
     tagline: 'Profesjonalny serwis i warsztat samochodowy w Krakowie',
     description: 'Od lat dbamy o bezpieczeństwo i sprawność Twojego samochodu. Oferujemy pełen zakres mechaniki pojazdowej, diagnostyki komputerowej oraz serwisu klimatyzacji.',
-    aboutText: 'AMS Bronowicki to nowoczesny, niezależny warsztat samochodowy zlokalizowany w krakowskich Bronowicach przy ul. Na Błonie 2. Dysponujemy nowoczesnymi stanowiskami naprawczymi, wyposażonymi w zaawansowany sprzęt diagnostyczny. Nasz zespół to wykwalifikowani mechanicy z pasją, którzy stale podnoszą swoje kwalifikacje. Do każdej naprawy podchodzimy rzetelnie, oferując uczciwą wycenę, jasną komunikację z klientem i gwarancję na wykonane usługi.',
+    aboutText: 'A jak Auto to nowoczesny, niezależny warsztat samochodowy zlokalizowany w Krakowie. Dysponujemy nowoczesnymi stanowiskami naprawczymi, wyposażonymi w zaawansowany sprzęt diagnostyczny. Nasz zespół to wykwalifikowani mechanicy z pasją, którzy stale podnoszą swoje kwalifikacje. Do każdej naprawy podchodzimy rzetelnie, oferując uczciwą wycenę, jasną komunikację z klientem i gwarancję na wykonane usługi.',
     address: {
-      street: 'ul. Na Błonie 2',
+      street: '',
       city: 'Kraków',
-      zip: '30-147',
-      googleMapsLink: 'https://maps.google.com/?q=AMS+Bronowicki+ul.+Na+B%C5%82onie+2+Krak%C3%B3w'
+      zip: '',
+      googleMapsLink: 'https://maps.google.com/?q=Krak%C3%B3w'
     },
-    phone: '+48 12 638 06 44',
-    email: 'serwis@ams-bronowicki.pl',
+    phone: '123 456 789',
+    email: 'kontakt@kontaktmailowy.pl',
     hours: {
       weekdays: '08:00 - 18:00',
       saturday: '09:00 - 14:00',
@@ -135,7 +135,7 @@ export const businessesData: { [key: string]: BusinessDetails } = {
       },
       {
         id: 'fluids',
-        title: 'Filtry i Oleje Экспресс',
+        title: 'Filtry i Oleje Express',
         description: 'Szybka wymiana oleju silnikowego, przekładniowego, filtrów powietrza, paliwa, kabinowych i oleju.',
         priceEstimate: 'od 80 PLN (+ części)',
         iconName: 'Droplet'
@@ -165,7 +165,7 @@ export const businessesData: { [key: string]: BusinessDetails } = {
         author: 'Tomasz Kowalski',
         avatar: 'T',
         rating: 5,
-        text: 'Najlepszy mechanik w Bronowicach. Naprawiam tu samochody służbowe i prywatne od kilku lat. Zawsze terminowo, uczciwie i profesjonalnie. Obsługa na najwyższym poziomie, zawsze chętnie doradzą.',
+        text: 'Najlepszy mechanik w mieście. Naprawiam tu samochody służbowe i prywatne od kilku lat. Zawsze terminowo, uczciwie i profesjonalnie. Obsługa na najwyższym poziomie, zawsze chętnie doradzą.',
         relativeTime: '2 tygodnie temu',
         platform: 'google'
       },
@@ -236,18 +236,18 @@ export const businessesData: { [key: string]: BusinessDetails } = {
   },
   rakowski: {
     id: 'rakowski',
-    name: 'Jacek Rakowski',
+    name: 'AutoJack',
     tagline: 'Profesjonalne blacharstwo i lakiernictwo samochodowe w Krakowie',
     description: 'Chcesz przywrócić swojemu autu dawny blask po stłuczce lub pozbyć się ognisk korozji? Oferujemy usługi blacharsko-lakiernicze na najwyższym poziomie rzemiosła.',
-    aboutText: 'Specjalistyczny zakład blacharsko-lakierniczy prowadzony przez mistrza Jacka Rakowskiego przy ul. Ojcowskiej 126 w Krakowie to synonim precyzji, trwałości i doskonałego rzemiosła. Naszą specjalnością są kompleksowe naprawy powypadkowe, bezgotówkowe usuwanie szkód z polis OC/AC, restauracja elementów skorodowanych oraz profesjonalne lakierowanie w nowoczesnej komorze bezpyłowej. Korzystamy wyłącznie z najwyższej klasy lakierów i materiałów renomowanych marek, co gwarantuje perfekcyjne dopasowanie odcieni i długowieczną ochronę antykorozyjną.',
+    aboutText: 'Specjalistyczny zakład blacharsko-lakierniczy prowadzony przez zespół AutoJack w Krakowie to synonim precyzji, trwałości i doskonałego rzemiosła. Naszą specjalnością są kompleksowe naprawy powypadkowe, bezgotówkowe usuwanie szkód z polis OC/AC, restauracja elementów skorodowanych oraz profesjonalne lakierowanie w nowoczesnej komorze bezpyłowej. Korzystamy wyłącznie z najwyższej klasy lakierów i materiałów renomowanych marek, co gwarantuje perfekcyjne dopasowanie odcieni i długowieczną ochronę antykorozyjną.',
     address: {
-      street: 'ul. Ojcowska 126',
+      street: '',
       city: 'Kraków',
-      zip: '31-344',
-      googleMapsLink: 'https://maps.google.com/?q=Blacharstwo+Lakiernictwo+Jacek+Rakowski+ul.+Ojcowska+126+Krak%C3%B3w'
+      zip: '',
+      googleMapsLink: 'https://maps.google.com/?q=Krak%C3%B3w'
     },
-    phone: '+48 502 612 054', // Realistyczny format polskiego telefonu komórkowego
-    email: 'kontakt@rakowski-blacharstwo.pl',
+    phone: '123 456 789',
+    email: 'kontakt@kontaktmailowy.pl',
     hours: {
       weekdays: '08:00 - 17:00',
       saturday: 'Zamknięte (kontakt telefoniczny)',
@@ -322,7 +322,7 @@ export const businessesData: { [key: string]: BusinessDetails } = {
         author: 'Damian Król',
         avatar: 'D',
         rating: 5,
-        text: 'Pan Jacek to prawdziwy artysta w swoim fachu! Lakierowałem u niego lewe tylne drzwi i błotnik po obcierce parkingowej. Lakier dobrany perfekcyjnie, pod światło nie ma żadnej różnicy w strukturze czy kolorze od reszty auta. Gorąco polecam!',
+        text: 'AutoJack to prawdziwy artysta w swoim fachu! Lakierowałem u nich lewe tylne drzwi i błotnik po obcierce parkingowej. Lakier dobrany perfekcyjnie, pod światło nie ma żadnej różnicy w strukturze czy kolorze od reszty auta. Gorąco polecam!',
         relativeTime: 'Wczoraj',
         platform: 'google'
       },
@@ -331,7 +331,7 @@ export const businessesData: { [key: string]: BusinessDetails } = {
         author: 'Ewelina Bednarek',
         avatar: 'E',
         rating: 5,
-        text: 'Warsztat uratował mój samochód przed zezłomowaniem po gradobiciu. Inni blacharze załamywali ręce, a Pan Jacek metodą PDR wyciągnął wszystkie 50 wgnieceń na masce i dachu. Auto wygląda jak nowe z salonu. Wielki szacunek za umiejętności!',
+        text: 'Warsztat uratował mój samochód przed zezłomowaniem po gradobiciu. Inni blacharze załamywali ręce, a AutoJack metodą PDR wyciągnął wszystkie 50 wgnieceń na masce i dachu. Auto wygląda jak nowe z salonu. Wielki szacunek za umiejętności!',
         relativeTime: '3 dni temu',
         platform: 'google'
       },
@@ -349,7 +349,7 @@ export const businessesData: { [key: string]: BusinessDetails } = {
         author: 'Łukasz Szymański',
         avatar: 'Ł',
         rating: 5,
-        text: 'Jeździłem po całym Krakowie, żeby znaleźć lakiernika, który podejmie się naprawy trudnego trzywarstwowego lakieru perłowego. Pan Jacek jako jedyny nie kręcił nosem i zrobił to wyśmienicie. zero przejść, cieniowanie idealne.',
+        text: 'Jeździłem po całym kraju, żeby znaleźć lakiernika, który podejmie się naprawy trudnego trzywarstwowego lakieru perłowego. AutoJack jako jedyny nie kręcił nosem i zrobił to wyśmienicie. zero przejść, cieniowanie idealne.',
         relativeTime: '2 tygodnie temu',
         platform: 'google'
       },
@@ -358,7 +358,7 @@ export const businessesData: { [key: string]: BusinessDetails } = {
         author: 'Magdalena Wilk',
         avatar: 'M',
         rating: 5,
-        text: 'Niezwykle uprzejmy właściciel z ogromnym doświadczeniem. Wszystko dokładnie wyjaśnił, doradził jak najlepiej zabezpieczyć progi przed zimą. Konserwacja podwozia wykonana super dokładnie, dostałam zdjęcia z przebiegu prac. Polecam z całego serca!',
+        text: 'Niezwykle uprzejma obsługa z ogromnym doświadczeniem. Wszystko dokładnie wyjaśnili, doradzili jak najlepiej zabezpieczyć progi przed zimą. Konserwacja podwozia wykonana super dokładnie, dostałam zdjęcia z przebiegu prac. Polecam z całego serca!',
         relativeTime: '3 tygodnie temu',
         platform: 'google'
       },
@@ -394,7 +394,7 @@ export const businessesData: { [key: string]: BusinessDetails } = {
         author: 'Patryk Juszczak',
         avatar: 'P',
         rating: 4,
-        text: 'Fachowcy z powołania. Blacharka zrobiona perfekcyjnie. Jedyne do czego mógłbym się przyczepić to mały poślizg jednodniowy w odbiorze, ale zostałem o tym uprzedzony telefonicznie, bo lakier musiał dłużej poschnąć. Efekt końcowy wynagradza czekanie.',
+        text: 'Fachowcy z powołania. Blacharka zrobiona perfekcyjnie. Jedyne do czego mógłbym się przyczepić to mały poślizg jednodniowy w odbiorze, ale zostałem o tym uprzedzony telefonicznie, bo lakier musiał dłużej poschnąć. Efekt końcowy powala.',
         relativeTime: '4 miesiące temu',
         platform: 'google'
       },
@@ -403,7 +403,7 @@ export const businessesData: { [key: string]: BusinessDetails } = {
         author: 'Janusz Bednarz',
         avatar: 'J',
         rating: 5,
-        text: 'Od ponad 10 lat, jeśli blacharka lub lakier, to tylko u pana Jacka. Nigdy się nie zawiodłem. Auta po naprawach bez problemu przechodzą wszelkie kontrole grubości lakieru, bo szpachli kładą minimalnie, wyprowadzając blachę do ideału.',
+        text: 'Od ponad 10 lat, jeśli blacharka lub lakier, to tylko w AutoJack. Nigdy się nie zawiodłem. Auta po naprawach bez problemu przechodzą wszelkie kontrole grubości lakieru, bo szpachli kładą minimalnie, wyprowadzając blachę do ideału.',
         relativeTime: '5 miesięcy temu',
         platform: 'google'
       }

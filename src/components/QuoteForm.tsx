@@ -266,7 +266,7 @@ export default function QuoteForm({
         </button>
 
         <p className="text-[10px] text-neutral-500 text-center font-mono leading-relaxed">
-          Zgodnie z RODO, dane osobowe podane w formularzu będą wykorzystane wyłącznie w celu przygotowania wyceny naprawy samochodu i kontaktu z klientem przez firmę {businessId === 'ams' ? 'AMS Bronowicki' : 'Warsztat Jacek Rakowski'}.
+          Zgodnie z RODO, dane osobowe podane w formularzu będą wykorzystane wyłącznie w celu przygotowania wyceny naprawy samochodu i kontaktu z klientem przez firmę {businessId === 'ams' ? 'A jak Auto' : 'Warsztat AutoJack'}.
         </p>
       </form>
     </div>

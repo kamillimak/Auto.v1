@@ -26,6 +26,7 @@ export default function InteractiveMap({
 }: InteractiveMapProps) {
   const [startPoint, setStartPoint] = useState('');
   const [routeBuilt, setRouteBuilt] = useState(false);
+  const [copied, setCopied] = useState(false);
 
   // Google Maps iframe embeds using coordinates in a beautiful responsive layout
   const iframeSrc = `https://maps.google.com/maps?q=${lat},${lng}&t=&z=16&ie=UTF8&iwloc=&output=embed`;
@@ -36,7 +37,7 @@ export default function InteractiveMap({
 
     // Build standard google maps direction query
     const origin = encodeURIComponent(startPoint);
-    const destination = encodeURIComponent(`${street}, ${zip} ${city}`);
+    const destination = encodeURIComponent(`${street ? street + ', ' : ''}${zip ? zip + ' ' : ''}${city}`);
     const directionsUrl = `https://www.google.com/maps/dir/?api=1&origin=${origin}&destination=${destination}&travelmode=driving`;
     
     // Open in a new tab safely
@@ -45,9 +46,10 @@ export default function InteractiveMap({
   };
 
   const handleCopyAddress = () => {
-    const textToCopy = `${street}, ${zip} ${city}`;
+    const textToCopy = `${street ? street + ', ' : ''}${zip ? zip + ' ' : ''}${city}`;
     navigator.clipboard.writeText(textToCopy);
-    alert('Adres został skopiowany do schowka!');
+    setCopied(true);
+    setTimeout(() => setCopied(false), 2000);
   };
 
   return (
@@ -85,9 +87,15 @@ export default function InteractiveMap({
               <div className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-neutral-400 shrink-0 mt-0.5" />
                 <div>
-                  <h4 className="font-semibold text-white/90 text-sm">Adres stacjonarny</h4>
-                  <p className="text-neutral-300 text-sm">{street}</p>
-                  <p className="text-neutral-400 text-xs font-mono">{zip} {city}</p>
+                  <h4 className="font-semibold text-white/90 text-sm">Lokalizacja stacjonarna</h4>
+                  {street ? (
+                    <>
+                      <p className="text-neutral-300 text-sm">{street}</p>
+                      <p className="text-neutral-400 text-xs font-mono">{zip} {city}</p>
+                    </>
+                  ) : (
+                    <p className="text-neutral-300 text-sm">{city}</p>
+                  )}
                 </div>
               </div>
 
@@ -116,13 +124,13 @@ export default function InteractiveMap({
             </div>
 
             {/* Actions */}
-            <div className="flex flex-wrap gap-2 mb-6">
+            <div className="flex flex-wrap gap-2 mb-6 items-center">
               <button
                 onClick={handleCopyAddress}
                 id="copy-address-btn"
-                className="px-4 py-2 rounded-lg bg-white/5 border border-white/15 hover:bg-white/10 text-xs text-white transition-all cursor-pointer font-medium"
+                className="px-4 py-2 rounded-lg bg-white/5 border border-white/15 hover:bg-white/10 text-xs text-white transition-all cursor-pointer font-medium min-w-[110px]"
               >
-                Kopiuj adres
+                {copied ? 'Skopiowano!' : 'Kopiuj adres'}
               </button>
               <a
                 href={googleMapsLink}
